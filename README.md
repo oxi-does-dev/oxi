@@ -20,8 +20,8 @@ Android-приложения, Termux-утилиты и Wayland/desktop-окру�
 
 | Проект | Что это | Статус |
 |---|---|---|
-| **oxide** (oxiDE) | Минималистичный Wayland-композитор на C/wlroots: master-stack тайлинг, воркспейсы, layer-shell, XWayland, IPC в духе driftwm. Прокси-режим (`oxide-proxy`): окна мигрируют через reload/перезапуск композитора без перезапуска приложений. Сборка — meson | private, в разработке |
-| **rocksy-shell** | Рабочий стол на Quickshell (QML) для Wayland: панель, лаунчер, буфер обмена, эмодзи, AI-панель, уведомления/DND, пикер цвета и рисовалка поверх окон (точки, прямые на Shift, привязка штрихов к окнам и воркспейсам) | private, в разработке |
+| **oxide** (oxiDE) | Минималистичный Wayland-композитор на C/wlroots: master-stack тайлинг, воркспейсы, layer-shell, XWayland, IPC в духе driftwm. Прокси-режим (`oxide-proxy`): окна мигрируют через reload/перезапуск композитора без перезапуска приложений. Сборка — meson | [исходники](https://github.com/oxi-does-dev/oxide) |
+| **rocksy-shell** | Рабочий стол на Quickshell (QML) для Wayland: панель, лаунчер, буфер обмена, эмодзи, AI-панель, уведомления/DND, пикер цвета и рисовалка поверх окон (точки, прямые на Shift, привязка штрихов к окнам и воркспейсам) | [исходники](https://github.com/oxi-does-dev/rocksy-shell) |
 | **sch** | Тот же дневник тремя реализациями в одном репозитории: Android (Java, без Gradle), desktop на Rust (egui) и терминал на C++ (Python-версия meshlib для сравнения); офлайн-кэш, локальный JSON API на 127.0.0.1:8787 | в разработке |
 | **dotfiles**, **vpnctl**, **bltui** | Конфиги, VPN-менеджер и Bluetooth TUI | private |
 
