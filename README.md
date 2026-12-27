@@ -11,7 +11,7 @@ Android-приложения, Termux-утилиты и Wayland/desktop-окру�
 
 | Проект | Что это | Ссылки |
 |---|---|---|
-| **xiboard** | Android-клавиатура: 54 раскладки, свайп, Т9, эмодзи, офлайн-голос Vosk | [исходники](https://github.com/oxi-does-dev/xiboard) · [релиз 2.6.0](https://github.com/oxi-does-dev/xiboard/releases/tag/v2.6.0) |
+| **xiboard** | Android-клавиатура: 54 раскладки, свайп, Т9, эмодзи, офлайн-голос Vosk | [исходники](https://github.com/oxi-does-dev/xiboard) · [релиз 2.6.1](https://github.com/oxi-does-dev/xiboard/releases/tag/v2.6.1) |
 | **OpenSchool** | Неофициальный дневник МЭШ для Android и терминала | [исходники](https://github.com/oxi-does-dev/openschool), ветка `local`, 2.31 |
 | **cli-tools** | Консольные утилиты: alarm, bt-sound, phone, voxbuddy и другие | private |
 | **tfm**, **tgtui** | Терминальные файловый менеджер и клиент | в разработке |
